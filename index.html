@@ -16,7 +16,7 @@
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://joacocarabio.github.io/espuma-web/">
   <meta name="theme-color" content="#1e4632">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23f4d9dc'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%231e4632'%3EE%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23f7e6e8'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='40' font-weight='700' text-anchor='middle' fill='%231e4632'%3EE%3C/text%3E%3C/svg%3E">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
@@ -30,7 +30,6 @@
   <meta property="og:image:alt" content="Desayuno con huevos revueltos, tostadas, palta, jugo de naranja y un capuchino Illy en una mesa de Espuma">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="preload" href="fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="estilos.css">
 
   <script type="application/ld+json">
@@ -64,120 +63,125 @@
   <a class="saltar" href="#contenido">Ir al contenido</a>
 
   <header class="barra">
-    <a class="marca" href="#inicio" aria-label="Espuma de Cafés y Lavados, inicio">Espuma</a>
-    <nav aria-label="Secciones">
-      <a href="#lavadero">Lavadero</a>
-      <a href="#carta">Carta</a>
-      <a href="#como-llegar">Cómo llegar</a>
-    </nav>
+    <div class="envoltura barra-fila">
+      <a class="marca" href="#inicio" aria-label="Espuma de Cafés y Lavados, inicio">Espuma</a>
+      <nav aria-label="Secciones">
+        <a href="#lavadero">Lavadero</a>
+        <a href="#carta">Carta</a>
+        <a href="#como-llegar">Horario</a>
+      </nav>
+    </div>
   </header>
 
   <main id="contenido">
     <section class="portada" id="inicio">
-      <div class="portada-texto">
-        <p class="logotipo" aria-hidden="true"><span class="palabra">Espuma</span> <span>de cafés y lavados</span></p>
-        <h1>Lavadero de autos y café en Tristán Suárez</h1>
-        <p class="bajada">Sobre la Autopista Ezeiza-Cañuelas, km 41. Dejás el auto, elegís el lavado y esperás con un café Illy, un almuerzo o un helado artesanal. Sin turno: atendemos por orden de llegada.</p>
+      <div class="envoltura portada-grilla">
+        <div class="portada-texto">
+          <h1>Lavadero de autos y café en Tristán Suárez</h1>
+          <p class="bajada">Dejás el auto, elegís el lavado y esperás con un café Illy, un almuerzo o un helado artesanal. Sin turno, por orden de llegada.</p>
+          <p class="ubicacion">Autopista Ezeiza-Cañuelas, km 41</p>
 
-        <p class="estado" data-estado hidden></p>
+          <p class="estado" data-estado hidden></p>
 
-        <div class="acciones">
-          <a class="boton boton-lleno" href="https://wa.me/5491176233120" target="_blank" rel="noopener">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>
-            Escribinos por WhatsApp
-          </a>
-          <a class="boton boton-borde" href="https://www.google.com/maps/dir/?api=1&amp;destination=Espuma%20de%20Caf%C3%A9s%20y%20Lavados%2C%20Au.%20Ezeiza%20-%20Ca%C3%B1uelas%20km%2041%2C%20Trist%C3%A1n%20Su%C3%A1rez%2C%20Buenos%20Aires%2C%20Argentina&amp;travelmode=driving" target="_blank" rel="noopener">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
-            Cómo llegar
+          <div class="acciones">
+            <a class="boton boton-lleno" href="https://wa.me/5491176233120" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>
+              Escribinos por WhatsApp
+            </a>
+            <a class="boton boton-borde" href="https://www.google.com/maps/dir/?api=1&amp;destination=Espuma%20de%20Caf%C3%A9s%20y%20Lavados%2C%20Au.%20Ezeiza%20-%20Ca%C3%B1uelas%20km%2041%2C%20Trist%C3%A1n%20Su%C3%A1rez%2C%20Buenos%20Aires%2C%20Argentina&amp;travelmode=driving" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+              Cómo llegar
+            </a>
+          </div>
+
+          <a class="resena" href="https://www.google.com/maps/search/?api=1&amp;query=Espuma%20de%20Caf%C3%A9s%20y%20Lavados%2C%20Au.%20Ezeiza%20-%20Ca%C3%B1uelas%20km%2041%2C%20Trist%C3%A1n%20Su%C3%A1rez" target="_blank" rel="noopener">
+            <span class="estrellas" aria-hidden="true">★★★★★</span>
+            <span>4,9 de 5 en Google, con 60 opiniones</span>
           </a>
         </div>
 
-        <a class="resena" href="https://www.google.com/maps/search/?api=1&amp;query=Espuma%20de%20Caf%C3%A9s%20y%20Lavados%2C%20Au.%20Ezeiza%20-%20Ca%C3%B1uelas%20km%2041%2C%20Trist%C3%A1n%20Su%C3%A1rez" target="_blank" rel="noopener">
-          <span class="estrellas" aria-hidden="true">★★★★★</span>
-          <span>4,9 de 5 con 60 opiniones en Google</span>
-        </a>
-      </div>
-
-      <div class="burbujas">
-        <figure class="burbuja burbuja-cafe">
-          <img src="img/tostada-palta-huevos-cafe.jpg" width="591" height="1280" alt="Tostada con palta y huevos revueltos, jugo de naranja y un café con leche en vaso de vidrio sobre un individual rosa con hojas" fetchpriority="high">
-          <figcaption>La espuma del café</figcaption>
-        </figure>
-        <figure class="burbuja burbuja-lavado">
+        <figure class="portada-foto">
           <img src="img/pickup-con-espuma.jpg" width="736" height="1148" alt="Camioneta Toyota blanca recién lavada bajo el techo del lavadero, con espuma en el piso" fetchpriority="high">
-          <figcaption>La espuma del lavado</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="lavadero" id="lavadero" aria-labelledby="t-lavadero">
+    <section class="seccion seccion-suave" id="lavadero" aria-labelledby="t-lavadero">
       <div class="envoltura">
-        <h2 id="t-lavadero">Lavadero premium, sin turno</h2>
-        <p class="intro">Llegás, elegís el lavado y mientras tanto aprovechás la espera. Somos un lavadero de autos sobre la autopista, entre Ezeiza y Cañuelas, y abrimos también los días de lluvia.</p>
+        <div class="cabeza">
+          <h2 id="t-lavadero">Lavadero premium, sin turno</h2>
+          <p>Sobre la autopista, entre Ezeiza y Cañuelas. Abrimos también los días de lluvia. En 18 meses atendimos 1.835 vehículos y recibimos 7.077 clientes.</p>
+        </div>
 
-        <div class="paquetes">
-          <div class="paquete">
-            <h3>Express</h3>
-            <p>Lavado exterior rápido. Ideal para mantener el auto limpio.</p>
+        <div class="lavadero-grilla">
+          <div class="tarjeta">
+            <h3>Precios por vehículo</h3>
+            <div class="tabla-precios">
+              <table>
+                <caption>Con IVA incluido</caption>
+                <thead>
+                  <tr><th scope="col">Vehículo</th><th scope="col">Express</th><th scope="col">Básico</th><th scope="col">Premium</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Auto</th><td>$ 12.000</td><td>$ 23.000</td><td>$ 34.500</td></tr>
+                  <tr><th scope="row">SUV</th><td>$ 17.500</td><td>$ 29.000</td><td>$ 37.500</td></tr>
+                  <tr><th scope="row">4×4</th><td>$ 23.000</td><td>$ 34.500</td><td>$ 40.000</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <details>
+              <summary>Qué incluye cada lavado</summary>
+              <dl class="incluye">
+                <dt>Express</dt>
+                <dd>Lavado exterior rápido. Ideal para mantener el auto limpio.</dd>
+                <dt>Básico</dt>
+                <dd>Aspirado, vidrios por fuera, lavado exterior y silicona en ruedas.</dd>
+                <dt>Premium</dt>
+                <dd>Aspirado, limpieza interior con APC y emulsión al agua, aroma para el tablero, lavado exterior, encerado, silicona en ruedas e hidratante de plásticos.</dd>
+              </dl>
+            </details>
           </div>
-          <div class="paquete">
-            <h3>Básico</h3>
-            <p>Aspirado, vidrios por fuera, lavado exterior y silicona en ruedas.</p>
-          </div>
-          <div class="paquete">
-            <h3>Premium</h3>
-            <p>Aspirado, limpieza interior con APC y emulsión al agua, aroma para el tablero, lavado exterior, encerado, silicona en ruedas e hidratante de plásticos.</p>
+
+          <div class="tarjeta">
+            <h3>Servicios aparte</h3>
+            <ul class="lista-precios">
+              <li><span>Lavado de motor</span><b>$ 23.000</b></li>
+              <li><span>Lavado de chasis</span><b>$ 29.000</b></li>
+              <li><span>Moto</span><b>$ 17.500</b></li>
+              <li><span>Limpieza de tapizado</span><b>$ 46.000</b></li>
+            </ul>
           </div>
         </div>
 
-        <div class="tabla-precios">
-          <table>
-            <caption>Precios por tipo de vehículo, con IVA incluido</caption>
-            <thead>
-              <tr><th scope="col">Vehículo</th><th scope="col">Express</th><th scope="col">Básico</th><th scope="col">Premium</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">Auto</th><td>$ 12.000</td><td>$ 23.000</td><td>$ 34.500</td></tr>
-              <tr><th scope="row">SUV</th><td>$ 17.500</td><td>$ 29.000</td><td>$ 37.500</td></tr>
-              <tr><th scope="row">4×4</th><td>$ 23.000</td><td>$ 34.500</td><td>$ 40.000</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h3 class="subtitulo">Servicios aparte</h3>
-        <ul class="lista-precios lista-clara">
-          <li><span>Lavado de motor</span><b>$ 23.000</b></li>
-          <li><span>Lavado de chasis</span><b>$ 29.000</b></li>
-          <li><span>Moto</span><b>$ 17.500</b></li>
-          <li><span>Limpieza de tapizado</span><b>$ 46.000</b></li>
-        </ul>
-
-        <div class="fotos-lavadero">
+        <div class="fotos fotos-dos">
           <img src="img/suv-lavado-brillo.jpg" width="684" height="927" loading="lazy" alt="Mercedes-Benz SUV gris oscuro recién lavado, con el capó brillante, en la rampa del lavadero">
           <img src="img/lavador-secado-a-mano.jpg" width="591" height="1280" loading="lazy" alt="Lavador con la remera rosa de Espuma secando a mano con paño de microfibra una camioneta gris">
         </div>
       </div>
     </section>
 
-    <section class="carta" id="carta" aria-labelledby="t-carta">
+    <section class="seccion" id="carta" aria-labelledby="t-carta">
       <div class="envoltura">
-        <h2 id="t-carta">La carta</h2>
-        <p class="intro">Café Illy, desayunos, almuerzos y helado artesanal. Podés venir a comer aunque no laves el auto.</p>
-
-        <div class="galeria" role="list">
-          <figure role="listitem"><img src="img/desayuno-cafe-illy.jpg" width="1280" height="591" loading="lazy" alt="Desayuno en una mesa de madera: tostadas, huevos revueltos, palta, queso crema, jugo de naranja y un capuchino en taza Illy"><figcaption>Desayuno con café Illy</figcaption></figure>
-          <figure role="listitem"><img src="img/tostada-jamon-crudo-huevos.jpg" width="590" height="1280" loading="lazy" alt="Bruschetta con jamón crudo enrollado sobre huevos revueltos y queso crema con ciboulette"><figcaption>Bruschetta de crudo</figcaption></figure>
-          <figure role="listitem"><img src="img/waffle-helado-chocolate.jpg" width="896" height="1195" loading="lazy" alt="Waffles con una bocha de helado de chocolate, salsa de chocolate, frutillas y frutos rojos"><figcaption>Waffles con helado</figcaption></figure>
-          <figure role="listitem"><img src="img/hamburguesa-con-papas.jpg" width="591" height="1280" loading="lazy" alt="Hamburguesa con rúcula, tomate y queso, papas fritas y ketchup, con la pared verde del salón de fondo"><figcaption>Hamburguesa con papas</figcaption></figure>
-          <figure role="listitem"><img src="img/torta-merengue-dulce-de-leche.jpg" width="591" height="1280" loading="lazy" alt="Porción de torta de capas finas con dulce de leche y merengue quemado"><figcaption>Porción de torta</figcaption></figure>
-          <figure role="listitem"><img src="img/empanadas-fritas.jpg" width="591" height="1280" loading="lazy" alt="Dos empanadas fritas con gajos de limón en un plato blanco"><figcaption>Empanadas</figcaption></figure>
+        <div class="cabeza">
+          <h2 id="t-carta">La carta</h2>
+          <p>Café Illy, desayunos, almuerzos y helado artesanal. Podés venir a comer aunque no laves el auto.</p>
         </div>
+
+        <ul class="fotos fotos-carta">
+          <li><figure><img src="img/desayuno-cafe-illy.jpg" width="1280" height="591" loading="lazy" alt="Desayuno en una mesa de madera: tostadas, huevos revueltos, palta, queso crema, jugo de naranja y un capuchino en taza Illy"><figcaption>Desayuno con café Illy</figcaption></figure></li>
+          <li><figure><img src="img/tostada-jamon-crudo-huevos.jpg" width="590" height="1280" loading="lazy" alt="Bruschetta con jamón crudo enrollado sobre huevos revueltos y queso crema con ciboulette"><figcaption>Bruschetta de crudo</figcaption></figure></li>
+          <li><figure><img src="img/waffle-helado-chocolate.jpg" width="896" height="1195" loading="lazy" alt="Waffles con una bocha de helado de chocolate, salsa de chocolate, frutillas y frutos rojos"><figcaption>Waffles con helado</figcaption></figure></li>
+          <li><figure><img src="img/hamburguesa-con-papas.jpg" width="591" height="1280" loading="lazy" alt="Hamburguesa con rúcula, tomate y queso, papas fritas y ketchup, con la pared verde del salón de fondo"><figcaption>Hamburguesa con papas</figcaption></figure></li>
+          <li><figure><img src="img/torta-merengue-dulce-de-leche.jpg" width="591" height="1280" loading="lazy" alt="Porción de torta de capas finas con dulce de leche y merengue quemado"><figcaption>Porción de torta</figcaption></figure></li>
+          <li><figure><img src="img/empanadas-fritas.jpg" width="591" height="1280" loading="lazy" alt="Dos empanadas fritas con gajos de limón en un plato blanco"><figcaption>Empanadas</figcaption></figure></li>
+        </ul>
 
         <div class="cartas">
           <div class="grupo">
             <h3>Cafetería</h3>
 
-            <details open>
+            <details>
               <summary>Café y bebidas calientes</summary>
               <ul class="lista-precios">
                 <li><span>Café o pocillo</span><b>$ 4.200</b></li>
@@ -348,15 +352,8 @@
       </div>
     </section>
 
-    <section class="opiniones" aria-labelledby="t-opiniones">
-      <div class="envoltura">
-        <h2 id="t-opiniones">4,9 de 5 en Google</h2>
-        <p>Con 60 opiniones de clientes. En 18 meses atendimos 1.835 vehículos y recibimos 7.077 clientes.</p>
-        <a class="enlace" href="https://www.google.com/maps/search/?api=1&amp;query=Espuma%20de%20Caf%C3%A9s%20y%20Lavados%2C%20Au.%20Ezeiza%20-%20Ca%C3%B1uelas%20km%2041%2C%20Trist%C3%A1n%20Su%C3%A1rez" target="_blank" rel="noopener">Leer las opiniones en Google Maps</a>
-      </div>
-    </section>
 
-    <section class="llegar" id="como-llegar" aria-labelledby="t-llegar">
+    <section class="seccion seccion-suave" id="como-llegar" aria-labelledby="t-llegar">
       <div class="envoltura llegar-grilla">
         <div>
           <h2 id="t-llegar">Cómo llegar</h2>
@@ -364,14 +361,14 @@
             Au. Ezeiza - Cañuelas km 41<br>
             B1806 Tristán Suárez, Provincia de Buenos Aires
           </address>
-          <p>Estamos sobre la Autopista Ezeiza-Cañuelas, en el km 41. Podés venir a lavar el auto o solo a tomar un café o almorzar.</p>
+          <p>Podés venir a lavar el auto o solo a tomar un café o almorzar.</p>
           <div class="acciones">
-            <a class="boton boton-lleno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Espuma%20de%20Caf%C3%A9s%20y%20Lavados%2C%20Au.%20Ezeiza%20-%20Ca%C3%B1uelas%20km%2041%2C%20Trist%C3%A1n%20Su%C3%A1rez%2C%20Buenos%20Aires%2C%20Argentina&amp;travelmode=driving" target="_blank" rel="noopener">Abrir el recorrido en Google Maps</a>
-            <a class="boton boton-borde" href="https://wa.me/5491176233120" target="_blank" rel="noopener">WhatsApp 11 7623-3120</a>
+            <a class="boton boton-lleno" href="https://wa.me/5491176233120" target="_blank" rel="noopener">WhatsApp 11 7623-3120</a>
+            <a class="boton boton-borde" href="https://www.google.com/maps/dir/?api=1&amp;destination=Espuma%20de%20Caf%C3%A9s%20y%20Lavados%2C%20Au.%20Ezeiza%20-%20Ca%C3%B1uelas%20km%2041%2C%20Trist%C3%A1n%20Su%C3%A1rez%2C%20Buenos%20Aires%2C%20Argentina&amp;travelmode=driving" target="_blank" rel="noopener">Abrir el recorrido en Google Maps</a>
           </div>
         </div>
 
-        <div>
+        <div class="tarjeta">
           <h3>Horario</h3>
           <table class="horario" data-horario>
             <tbody>
@@ -387,8 +384,8 @@
   </main>
 
   <footer class="pie">
-    <div class="envoltura">
-      <p class="logotipo logotipo-chico"><span class="palabra">Espuma</span> <span>de cafés y lavados</span></p>
+    <div class="envoltura pie-fila">
+      <p class="marca-pie">Espuma de Cafés y Lavados</p>
       <p>Lavadero premium, café Illy, restaurante y heladería artesanal en Tristán Suárez.</p>
       <p><a href="https://www.instagram.com/espuma2025/" target="_blank" rel="noopener">Instagram @espuma2025</a></p>
     </div>
