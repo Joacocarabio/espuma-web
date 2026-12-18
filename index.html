@@ -1,0 +1,399 @@
+<!doctype html>
+<!--
+  CÓMO EDITAR
+  - Precios del lavadero: tabla dentro de <section id="lavadero">.
+  - Precios de la carta: listas dentro de <section id="carta">. Cada ítem es una línea <li>; cambiá el número.
+  - Horario: tabla dentro de <section id="como-llegar"> (el cartel "Abierto ahora" lo lee de ahí).
+    Si cambia el horario, actualizá también "openingHoursSpecification" en el JSON-LD de acá abajo.
+-->
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lavadero de autos y café en Tristán Suárez | Espuma de Cafés y Lavados</title>
+  <meta name="description" content="Lavadero de autos premium y cafetería con café Illy en la Autopista Ezeiza-Cañuelas km 41, Tristán Suárez. Sin turno. También restaurante y heladería artesanal.">
+  <!-- Maqueta: no indexar mientras viva en GitHub Pages. Sacar esta línea al publicar en el dominio final. -->
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://joacocarabio.github.io/espuma-web/">
+  <meta name="theme-color" content="#1e4632">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23f4d9dc'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%231e4632'%3EE%3C/text%3E%3C/svg%3E">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Espuma de Cafés y Lavados">
+  <meta property="og:title" content="Espuma de Cafés y Lavados: lavadero de autos y café en Tristán Suárez">
+  <meta property="og:description" content="Dejás el auto en el lavadero y esperás con un café Illy, un almuerzo o un helado artesanal. Autopista Ezeiza-Cañuelas km 41. Sin turno.">
+  <meta property="og:url" content="https://joacocarabio.github.io/espuma-web/">
+  <meta property="og:image" content="https://joacocarabio.github.io/espuma-web/img/desayuno-cafe-illy.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="591">
+  <meta property="og:image:alt" content="Desayuno con huevos revueltos, tostadas, palta, jugo de naranja y un capuchino Illy en una mesa de Espuma">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["AutoWash", "CafeOrCoffeeShop"],
+    "name": "Espuma de Cafés y Lavados",
+    "description": "Lavadero de autos premium con cafetería (café Illy), restaurante y heladería artesanal en la Autopista Ezeiza-Cañuelas km 41, Tristán Suárez.",
+    "url": "https://joacocarabio.github.io/espuma-web/",
+    "image": "https://joacocarabio.github.io/espuma-web/img/desayuno-cafe-illy.jpg",
+    "telephone": "+54 9 11 7623-3120",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Au. Ezeiza - Cañuelas km 41",
+      "addressLocality": "Tristán Suárez",
+      "addressRegion": "Provincia de Buenos Aires",
+      "postalCode": "B1806",
+      "addressCountry": "AR"
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Espuma%20de%20Caf%C3%A9s%20y%20Lavados%2C%20Au.%20Ezeiza%20-%20Ca%C3%B1uelas%20km%2041%2C%20Trist%C3%A1n%20Su%C3%A1rez",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "09:00", "closes": "18:00" }
+    ],
+    "servesCuisine": ["Café", "Brunch", "Hamburguesas", "Helado artesanal"],
+    "sameAs": ["https://www.instagram.com/espuma2025/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+
+  <header class="barra">
+    <a class="marca" href="#inicio" aria-label="Espuma de Cafés y Lavados, inicio">Espuma</a>
+    <nav aria-label="Secciones">
+      <a href="#lavadero">Lavadero</a>
+      <a href="#carta">Carta</a>
+      <a href="#como-llegar">Cómo llegar</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="portada" id="inicio">
+      <div class="portada-texto">
+        <p class="logotipo" aria-hidden="true"><span class="palabra">Espuma</span> <span>de cafés y lavados</span></p>
+        <h1>Lavadero de autos y café en Tristán Suárez</h1>
+        <p class="bajada">Sobre la Autopista Ezeiza-Cañuelas, km 41. Dejás el auto, elegís el lavado y esperás con un café Illy, un almuerzo o un helado artesanal. Sin turno: atendemos por orden de llegada.</p>
+
+        <p class="estado" data-estado hidden></p>
+
+        <div class="acciones">
+          <a class="boton boton-lleno" href="https://wa.me/5491176233120" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>
+            Escribinos por WhatsApp
+          </a>
+          <a class="boton boton-borde" href="https://www.google.com/maps/dir/?api=1&amp;destination=Espuma%20de%20Caf%C3%A9s%20y%20Lavados%2C%20Au.%20Ezeiza%20-%20Ca%C3%B1uelas%20km%2041%2C%20Trist%C3%A1n%20Su%C3%A1rez%2C%20Buenos%20Aires%2C%20Argentina&amp;travelmode=driving" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+            Cómo llegar
+          </a>
+        </div>
+
+        <a class="resena" href="https://www.google.com/maps/search/?api=1&amp;query=Espuma%20de%20Caf%C3%A9s%20y%20Lavados%2C%20Au.%20Ezeiza%20-%20Ca%C3%B1uelas%20km%2041%2C%20Trist%C3%A1n%20Su%C3%A1rez" target="_blank" rel="noopener">
+          <span class="estrellas" aria-hidden="true">★★★★★</span>
+          <span>4,9 de 5 con 60 opiniones en Google</span>
+        </a>
+      </div>
+
+      <div class="burbujas">
+        <figure class="burbuja burbuja-cafe">
+          <img src="img/tostada-palta-huevos-cafe.jpg" width="591" height="1280" alt="Tostada con palta y huevos revueltos, jugo de naranja y un café con leche en vaso de vidrio sobre un individual rosa con hojas" fetchpriority="high">
+          <figcaption>La espuma del café</figcaption>
+        </figure>
+        <figure class="burbuja burbuja-lavado">
+          <img src="img/pickup-con-espuma.jpg" width="736" height="1148" alt="Camioneta Toyota blanca recién lavada bajo el techo del lavadero, con espuma en el piso" fetchpriority="high">
+          <figcaption>La espuma del lavado</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="lavadero" id="lavadero" aria-labelledby="t-lavadero">
+      <div class="envoltura">
+        <h2 id="t-lavadero">Lavadero premium, sin turno</h2>
+        <p class="intro">Llegás, elegís el lavado y mientras tanto aprovechás la espera. Somos un lavadero de autos sobre la autopista, entre Ezeiza y Cañuelas, y abrimos también los días de lluvia.</p>
+
+        <div class="paquetes">
+          <div class="paquete">
+            <h3>Express</h3>
+            <p>Lavado exterior rápido. Ideal para mantener el auto limpio.</p>
+          </div>
+          <div class="paquete">
+            <h3>Básico</h3>
+            <p>Aspirado, vidrios por fuera, lavado exterior y silicona en ruedas.</p>
+          </div>
+          <div class="paquete">
+            <h3>Premium</h3>
+            <p>Aspirado, limpieza interior con APC y emulsión al agua, aroma para el tablero, lavado exterior, encerado, silicona en ruedas e hidratante de plásticos.</p>
+          </div>
+        </div>
+
+        <div class="tabla-precios">
+          <table>
+            <caption>Precios por tipo de vehículo, con IVA incluido</caption>
+            <thead>
+              <tr><th scope="col">Vehículo</th><th scope="col">Express</th><th scope="col">Básico</th><th scope="col">Premium</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Auto</th><td>$ 12.000</td><td>$ 23.000</td><td>$ 34.500</td></tr>
+              <tr><th scope="row">SUV</th><td>$ 17.500</td><td>$ 29.000</td><td>$ 37.500</td></tr>
+              <tr><th scope="row">4×4</th><td>$ 23.000</td><td>$ 34.500</td><td>$ 40.000</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="subtitulo">Servicios aparte</h3>
+        <ul class="lista-precios lista-clara">
+          <li><span>Lavado de motor</span><b>$ 23.000</b></li>
+          <li><span>Lavado de chasis</span><b>$ 29.000</b></li>
+          <li><span>Moto</span><b>$ 17.500</b></li>
+          <li><span>Limpieza de tapizado</span><b>$ 46.000</b></li>
+        </ul>
+
+        <div class="fotos-lavadero">
+          <img src="img/suv-lavado-brillo.jpg" width="684" height="927" loading="lazy" alt="Mercedes-Benz SUV gris oscuro recién lavado, con el capó brillante, en la rampa del lavadero">
+          <img src="img/lavador-secado-a-mano.jpg" width="591" height="1280" loading="lazy" alt="Lavador con la remera rosa de Espuma secando a mano con paño de microfibra una camioneta gris">
+        </div>
+      </div>
+    </section>
+
+    <section class="carta" id="carta" aria-labelledby="t-carta">
+      <div class="envoltura">
+        <h2 id="t-carta">La carta</h2>
+        <p class="intro">Café Illy, desayunos, almuerzos y helado artesanal. Podés venir a comer aunque no laves el auto.</p>
+
+        <div class="galeria" role="list">
+          <figure role="listitem"><img src="img/desayuno-cafe-illy.jpg" width="1280" height="591" loading="lazy" alt="Desayuno en una mesa de madera: tostadas, huevos revueltos, palta, queso crema, jugo de naranja y un capuchino en taza Illy"><figcaption>Desayuno con café Illy</figcaption></figure>
+          <figure role="listitem"><img src="img/tostada-jamon-crudo-huevos.jpg" width="590" height="1280" loading="lazy" alt="Bruschetta con jamón crudo enrollado sobre huevos revueltos y queso crema con ciboulette"><figcaption>Bruschetta de crudo</figcaption></figure>
+          <figure role="listitem"><img src="img/waffle-helado-chocolate.jpg" width="896" height="1195" loading="lazy" alt="Waffles con una bocha de helado de chocolate, salsa de chocolate, frutillas y frutos rojos"><figcaption>Waffles con helado</figcaption></figure>
+          <figure role="listitem"><img src="img/hamburguesa-con-papas.jpg" width="591" height="1280" loading="lazy" alt="Hamburguesa con rúcula, tomate y queso, papas fritas y ketchup, con la pared verde del salón de fondo"><figcaption>Hamburguesa con papas</figcaption></figure>
+          <figure role="listitem"><img src="img/torta-merengue-dulce-de-leche.jpg" width="591" height="1280" loading="lazy" alt="Porción de torta de capas finas con dulce de leche y merengue quemado"><figcaption>Porción de torta</figcaption></figure>
+          <figure role="listitem"><img src="img/empanadas-fritas.jpg" width="591" height="1280" loading="lazy" alt="Dos empanadas fritas con gajos de limón en un plato blanco"><figcaption>Empanadas</figcaption></figure>
+        </div>
+
+        <div class="cartas">
+          <div class="grupo">
+            <h3>Cafetería</h3>
+
+            <details open>
+              <summary>Café y bebidas calientes</summary>
+              <ul class="lista-precios">
+                <li><span>Café o pocillo</span><b>$ 4.200</b></li>
+                <li><span>Jarrito</span><b>$ 4.700</b></li>
+                <li><span>Doble</span><b>$ 5.500</b></li>
+                <li><span>Café con leche</span><b>$ 5.800</b></li>
+                <li><span>Tazón de café con leche</span><b>$ 6.900</b></li>
+                <li><span>Capuchino</span><b>$ 6.600</b></li>
+                <li><span>Té</span><b>$ 4.400</b></li>
+                <li><span>Submarino</span><b>$ 6.300</b></li>
+                <li><span>Chocolatada</span><b>$ 5.000</b></li>
+                <li><span>Ice latte</span><b>$ 6.600</b></li>
+                <li><span>Frappuccino</span><b>$ 6.600</b></li>
+                <li><span>Adicional crema</span><b>$ 1.800</b></li>
+              </ul>
+            </details>
+
+            <details>
+              <summary>Desayunos y meriendas</summary>
+              <p class="nota">Todos incluyen una infusión (café con leche, lágrima, cortado, café doble o té) y un mini exprimido de naranja.</p>
+              <ul class="lista-precios">
+                <li><span>Campestre <small>3 tostadas con queso y mermelada o dulce de leche</small></span><b>$ 7.300</b></li>
+                <li><span>Clásico <small>2 medialunas</small></span><b>$ 7.600</b></li>
+                <li><span>Porteño <small>Tostado de miga de jamón y queso</small></span><b>$ 12.900</b></li>
+                <li><span>Francés <small>Croissant con jamón y queso</small></span><b>$ 12.000</b></li>
+                <li><span>Saludable <small>2 tostadas, huevos revueltos, palta y queso crema</small></span><b>$ 13.000</b></li>
+                <li><span>Dulzura <small>Porción de torta</small></span><b>$ 13.000</b></li>
+                <li><span>Energía <small>Avocado toast</small></span><b>$ 13.000</b></li>
+              </ul>
+            </details>
+
+            <details>
+              <summary>Pastelería</summary>
+              <ul class="lista-precios">
+                <li><span>Medialunas</span><b>$ 1.700</b></li>
+                <li><span>Croissant</span><b>$ 4.500</b></li>
+                <li><span>Alfajor</span><b>$ 4.000</b></li>
+                <li><span>Waffles con helado</span><b>$ 8.500</b></li>
+                <li><span>Tiramisú</span><b>$ 9.200</b></li>
+                <li><span>Porción de torta</span><b>$ 9.600</b></li>
+                <li><span>Adicional jamón y queso</span><b>$ 1.700</b></li>
+              </ul>
+            </details>
+
+            <details>
+              <summary>Tostados y sándwiches</summary>
+              <ul class="lista-precios">
+                <li><span>Tostado de miga de jamón y queso</span><b>$ 8.800</b></li>
+                <li><span>Tostado de jamón y queso <small>Pan ciabatta, árabe o de campo</small></span><b>$ 9.400</b></li>
+                <li><span>Tostado de crudo y queso <small>Pan ciabatta, árabe o de campo</small></span><b>$ 9.900</b></li>
+                <li><span>Avocado toast</span><b>$ 9.200</b></li>
+                <li><span>Sándwich de crudo y queso</span><b>$ 9.900</b></li>
+                <li><span>Ciabatta de lomito y cheddar</span><b>$ 8.400</b></li>
+                <li><span>Bruschetta de crudo <small>Jamón crudo, huevos revueltos, queso crema y ciboulette</small></span><b>$ 9.900</b></li>
+              </ul>
+            </details>
+
+            <details>
+              <summary>Bebidas frías</summary>
+              <ul class="lista-precios">
+                <li><span>Exprimido de naranja</span><b>$ 6.600</b></li>
+                <li><span>Limonada con menta</span><b>$ 7.700</b></li>
+                <li><span>Pink Lemon</span><b>$ 8.400</b></li>
+                <li><span>Shake de naranja y frutilla</span><b>$ 7.700</b></li>
+                <li><span>Licuado con leche</span><b>$ 7.700</b></li>
+                <li><span>Agua con o sin gas</span><b>$ 4.000</b></li>
+                <li><span>Aguas saborizadas</span><b>$ 4.000</b></li>
+                <li><span>Gaseosas</span><b>$ 4.500</b></li>
+              </ul>
+            </details>
+          </div>
+
+          <div class="grupo">
+            <h3>Restaurante</h3>
+
+            <details>
+              <summary>Hamburguesas</summary>
+              <p class="nota">Todas vienen con papas fritas.</p>
+              <ul class="lista-precios">
+                <li><span>Clásica <small>Lechuga, tomate y cheddar</small></span><b>$ 13.400</b></li>
+                <li><span>Especial <small>Cheddar, panceta y cebolla caramelizada</small></span><b>$ 15.000</b></li>
+                <li><span>Espuma <small>Rúcula, tomate, queso y alioli</small></span><b>$ 14.000</b></li>
+                <li><span>Cheese burger</span><b>$ 13.400</b></li>
+              </ul>
+            </details>
+
+            <details>
+              <summary>Carnes y milanesas</summary>
+              <p class="nota">Con papas fritas, lechuga y tomate, rúcula y parmesano, o zanahoria y huevo.</p>
+              <ul class="lista-precios">
+                <li><span>Entraña</span><b>$ 26.400</b></li>
+                <li><span>Suprema grillé</span><b>$ 16.500</b></li>
+                <li><span>Milanesa de carne o pollo</span><b>$ 16.500</b></li>
+                <li><span>Milanesa napolitana <small>Salsa de tomate, queso y rodajas de tomate</small></span><b>$ 18.000</b></li>
+                <li><span>Milanesa cheddar <small>Cheddar, panceta y verdeo</small></span><b>$ 20.000</b></li>
+              </ul>
+            </details>
+
+            <details>
+              <summary>Sándwiches</summary>
+              <ul class="lista-precios">
+                <li><span>Lomo Espuma <small>Lomo, rúcula, tomate y queso</small></span><b>$ 16.700</b></li>
+                <li><span>Bondiola Espuma <small>Bondiola, lechuga, tomate y huevo</small></span><b>$ 13.000</b></li>
+                <li><span>Milanesa de carne o pollo <small>Lechuga, tomate, queso y huevo</small></span><b>$ 16.500</b></li>
+                <li><span>Crudo Espuma <small>Jamón crudo, queso, rúcula y parmesano</small></span><b>$ 16.000</b></li>
+              </ul>
+            </details>
+
+            <details>
+              <summary>Pizzas individuales</summary>
+              <ul class="lista-precios">
+                <li><span>Mozzarella</span><b>$ 11.000</b></li>
+                <li><span>Napolitana</span><b>$ 12.500</b></li>
+                <li><span>Jamón y morrones</span><b>$ 14.000</b></li>
+                <li><span>Crudo, rúcula y parmesano</span><b>$ 15.500</b></li>
+              </ul>
+            </details>
+
+            <details>
+              <summary>Pastas</summary>
+              <p class="nota">Con salsa filetto o crema rosa.</p>
+              <ul class="lista-precios">
+                <li><span>Tallarines</span><b>$ 16.000</b></li>
+                <li><span>Ravioles</span><b>$ 19.000</b></li>
+              </ul>
+            </details>
+
+            <details>
+              <summary>Ensaladas y omelettes</summary>
+              <ul class="lista-precios">
+                <li><span>Ensalada Espuma <small>Lechuga, rúcula, tomate, zanahoria, jamón, queso y huevo</small></span><b>$ 13.500</b></li>
+                <li><span>Ensalada César <small>Lechuga, croutons, pollo grillé, parmesano y aderezo César</small></span><b>$ 15.500</b></li>
+                <li><span>Omelette de jamón y queso</span><b>$ 11.000</b></li>
+                <li><span>Omelette de tomate y queso</span><b>$ 10.000</b></li>
+              </ul>
+            </details>
+
+            <details>
+              <summary>Para compartir</summary>
+              <ul class="lista-precios">
+                <li><span>Papas fritas</span><b>$ 5.500</b></li>
+                <li><span>Papas fritas provenzal</span><b>$ 6.000</b></li>
+                <li><span>Papas con cheddar, panceta y verdeo</span><b>$ 7.500</b></li>
+                <li><span>Dúo de empanadas soufflé</span><b>$ 7.200</b></li>
+                <li><span>Nuggets de pollo</span><b>$ 12.000</b></li>
+              </ul>
+            </details>
+            <p class="nota">Las bebidas son las mismas de la cafetería.</p>
+          </div>
+
+          <div class="grupo">
+            <h3>Heladería artesanal</h3>
+
+            <details>
+              <summary>Helados</summary>
+              <ul class="lista-precios">
+                <li><span>Vasito</span><b>$ 6.600</b></li>
+                <li><span>Cucurucho</span><b>$ 7.200</b></li>
+                <li><span>Cuarto kilo</span><b>$ 10.500</b></li>
+                <li><span>Medio kilo</span><b>$ 14.500</b></li>
+                <li><span>Kilo</span><b>$ 27.500</b></li>
+                <li><span>Milkshake</span><b>$ 8.800</b></li>
+                <li><span>Affogato</span><b>$ 8.800</b></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="opiniones" aria-labelledby="t-opiniones">
+      <div class="envoltura">
+        <h2 id="t-opiniones">4,9 de 5 en Google</h2>
+        <p>Con 60 opiniones de clientes. En 18 meses atendimos 1.835 vehículos y recibimos 7.077 clientes.</p>
+        <a class="enlace" href="https://www.google.com/maps/search/?api=1&amp;query=Espuma%20de%20Caf%C3%A9s%20y%20Lavados%2C%20Au.%20Ezeiza%20-%20Ca%C3%B1uelas%20km%2041%2C%20Trist%C3%A1n%20Su%C3%A1rez" target="_blank" rel="noopener">Leer las opiniones en Google Maps</a>
+      </div>
+    </section>
+
+    <section class="llegar" id="como-llegar" aria-labelledby="t-llegar">
+      <div class="envoltura llegar-grilla">
+        <div>
+          <h2 id="t-llegar">Cómo llegar</h2>
+          <address>
+            Au. Ezeiza - Cañuelas km 41<br>
+            B1806 Tristán Suárez, Provincia de Buenos Aires
+          </address>
+          <p>Estamos sobre la Autopista Ezeiza-Cañuelas, en el km 41. Podés venir a lavar el auto o solo a tomar un café o almorzar.</p>
+          <div class="acciones">
+            <a class="boton boton-lleno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Espuma%20de%20Caf%C3%A9s%20y%20Lavados%2C%20Au.%20Ezeiza%20-%20Ca%C3%B1uelas%20km%2041%2C%20Trist%C3%A1n%20Su%C3%A1rez%2C%20Buenos%20Aires%2C%20Argentina&amp;travelmode=driving" target="_blank" rel="noopener">Abrir el recorrido en Google Maps</a>
+            <a class="boton boton-borde" href="https://wa.me/5491176233120" target="_blank" rel="noopener">WhatsApp 11 7623-3120</a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Horario</h3>
+          <table class="horario" data-horario>
+            <tbody>
+              <tr data-dias="2,3,4,5" data-abre="8" data-cierra="18"><th scope="row">Martes a viernes</th><td>8 a 18 h</td></tr>
+              <tr data-dias="6,0" data-abre="9" data-cierra="18"><th scope="row">Sábados y domingos</th><td>9 a 18 h</td></tr>
+              <tr data-dias="1"><th scope="row">Lunes</th><td>Cerrado</td></tr>
+            </tbody>
+          </table>
+          <p class="nota">Abrimos también los días de lluvia. No hace falta reservar.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="envoltura">
+      <p class="logotipo logotipo-chico"><span class="palabra">Espuma</span> <span>de cafés y lavados</span></p>
+      <p>Lavadero premium, café Illy, restaurante y heladería artesanal en Tristán Suárez.</p>
+      <p><a href="https://www.instagram.com/espuma2025/" target="_blank" rel="noopener">Instagram @espuma2025</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

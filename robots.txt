@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joacocarabio.github.io/espuma-web/sitemap.xml

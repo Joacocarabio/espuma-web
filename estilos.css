@@ -1,0 +1,268 @@
+/* Espuma de Cafés y Lavados: colores sacados del local (individuales rosas con hojas, pared verde, logo verde) */
+@font-face {
+  font-family: "Bodoni Moda";
+  src: url("fonts/bodoni-moda.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --rosa: #f4d9dc;
+  --rosa-hondo: #e4b3ba;
+  --hoja: #1e4632;
+  --hoja-clara: #2f6a4b;
+  --brote: #9fd3ac;
+  --espresso: #2a1b14;
+  --espuma: #fffdfb;
+
+  --serif: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --ancho: 72rem;
+  --margen: clamp(1.25rem, 5vw, 3rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--espresso);
+  background: var(--espuma);
+}
+
+img { display: block; max-width: 100%; height: auto; }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.1; margin: 0; }
+h2 { font-size: clamp(2rem, 7vw, 3.25rem); letter-spacing: -0.01em; }
+h3 { font-size: 1.5rem; }
+
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--hoja-clara); outline-offset: 3px; border-radius: 4px; }
+
+.saltar {
+  position: absolute; left: 1rem; top: -4rem;
+  background: var(--hoja); color: var(--espuma); padding: .6rem 1rem; border-radius: 0 0 .5rem .5rem;
+}
+.saltar:focus { top: 0; z-index: 10; }
+
+.envoltura { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
+
+/* Barra superior */
+.barra {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: .9rem var(--margen);
+  background: var(--rosa);
+}
+.marca {
+  font-family: var(--serif); font-weight: 800; font-size: 1.5rem; letter-spacing: .02em;
+  color: var(--hoja); text-decoration: none;
+}
+.barra nav { display: flex; gap: 1.1rem; font-size: .95rem; }
+.barra nav a { text-decoration: none; padding: .35rem 0; border-bottom: 2px solid transparent; }
+.barra nav a:hover { border-bottom-color: var(--hoja); }
+
+/* Portada */
+.portada {
+  background: var(--rosa);
+  padding: 1.5rem var(--margen) 3.5rem;
+  display: grid;
+  gap: 2.5rem;
+  overflow: hidden;
+}
+.logotipo {
+  margin: 0 0 1.25rem;
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(4.5rem, 22vw, 10rem);
+  line-height: .82;
+  letter-spacing: -0.035em;
+  color: var(--hoja);
+}
+.logotipo .palabra { display: block; padding-bottom: .3em; }
+.logotipo span + span {
+  display: block;
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: max(1rem, .16em);
+  letter-spacing: .02em;
+  color: var(--hoja-clara);
+}
+.portada h1 {
+  font-size: clamp(1.75rem, 6vw, 2.6rem);
+  max-width: 18ch;
+}
+.bajada { max-width: 36rem; margin: 1rem 0 1.25rem; }
+
+.estado {
+  display: inline-flex; align-items: center; gap: .5rem;
+  margin: 0 0 1.25rem; padding: .35rem .8rem;
+  background: var(--espuma); border-radius: 999px; font-size: .95rem; font-weight: 600;
+}
+.estado::before { content: ""; width: .6rem; height: .6rem; border-radius: 50%; background: #b23a48; }
+.estado.abierto::before { background: #2e9a5a; }
+
+.acciones { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0 0 1.5rem; }
+.boton {
+  display: inline-flex; align-items: center; justify-content: center; gap: .55rem;
+  min-height: 3.1rem; padding: .75rem 1.35rem;
+  border-radius: 999px; border: 2px solid var(--hoja);
+  font-weight: 650; text-decoration: none; line-height: 1.2;
+}
+.boton svg { width: 1.25rem; height: 1.25rem; fill: currentColor; flex: none; }
+.boton-lleno { background: var(--hoja); color: var(--espuma); }
+.boton-lleno:hover { background: var(--hoja-clara); border-color: var(--hoja-clara); }
+.boton-borde { color: var(--hoja); }
+.boton-borde:hover { background: var(--espuma); }
+
+.resena { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .5rem; font-size: .95rem; text-underline-offset: 3px; }
+.estrellas { color: #b8862b; letter-spacing: .1em; }
+
+/* Las dos burbujas: la espuma del café y la del lavado */
+.burbujas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: start;
+  max-width: 34rem;
+}
+.burbuja { margin: 0; }
+.burbuja img {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  border-radius: 999px;
+  border: 6px solid var(--espuma);
+}
+.burbuja-lavado { margin-top: 3.5rem; }
+.burbuja-cafe img { object-position: 50% 70%; }
+.burbuja figcaption {
+  margin-top: .6rem; text-align: center;
+  font-family: var(--serif); font-size: 1.05rem; font-weight: 500;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .burbuja { animation: subir 1.1s cubic-bezier(.2, .7, .2, 1) both; }
+  .burbuja-lavado { animation-delay: .18s; }
+  @keyframes subir { from { opacity: 0; transform: translateY(2.5rem); } }
+}
+
+@media (min-width: 56rem) {
+  .portada {
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    padding-top: 3rem; padding-bottom: 5rem;
+    padding-left: max(var(--margen), calc((100vw - var(--ancho)) / 2 + var(--margen)));
+    padding-right: max(var(--margen), calc((100vw - var(--ancho)) / 2 + var(--margen)));
+  }
+  .burbujas { justify-self: end; width: 100%; }
+}
+
+/* Secciones */
+.lavadero, .carta, .opiniones, .llegar { padding: 4rem 0; }
+.intro { max-width: 40rem; margin: .9rem 0 2rem; font-size: 1.1rem; }
+.nota { font-size: .95rem; margin: .25rem 0 .75rem; opacity: .85; }
+.subtitulo { margin: 2.5rem 0 .5rem; }
+
+/* Lavadero */
+.lavadero { background: var(--hoja); color: var(--espuma); }
+.lavadero :focus-visible { outline-color: var(--brote); }
+
+.paquetes { display: grid; gap: 1rem; margin-bottom: 2rem; }
+.paquete { border-top: 1px solid rgba(255, 253, 251, .35); padding-top: 1rem; }
+.paquete h3 { color: var(--brote); }
+.paquete p { margin: .4rem 0 0; max-width: 34rem; }
+@media (min-width: 48rem) { .paquetes { grid-template-columns: repeat(3, 1fr); gap: 2rem; } }
+
+.tabla-precios { overflow-x: auto; }
+.tabla-precios table { width: 100%; min-width: 19rem; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.tabla-precios caption { text-align: left; font-size: .95rem; padding-bottom: .75rem; opacity: .85; }
+.tabla-precios th, .tabla-precios td { padding: .85rem .4rem; text-align: right; border-bottom: 1px solid rgba(255, 253, 251, .25); white-space: nowrap; }
+.tabla-precios th:first-child { text-align: left; padding-left: 0; }
+.tabla-precios thead th { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; color: var(--brote); }
+.tabla-precios tbody th { font-weight: 600; }
+.tabla-precios td { font-size: 1.05rem; }
+@media (max-width: 24rem) { .tabla-precios th, .tabla-precios td { font-size: .92rem; padding-inline: .2rem; } }
+
+.fotos-lavadero { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
+.fotos-lavadero img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 1.25rem; }
+@media (min-width: 48rem) { .fotos-lavadero { max-width: 44rem; } }
+
+/* Listas de precios (lavadero y carta) */
+.lista-precios { list-style: none; margin: 0; padding: 0; font-variant-numeric: tabular-nums; }
+.lista-precios li {
+  display: flex; align-items: baseline; gap: .5rem;
+  padding: .55rem 0;
+  border-bottom: 1px dotted var(--rosa-hondo);
+}
+.lista-precios li span { flex: 1; }
+.lista-precios small { display: block; font-size: .88rem; opacity: .78; margin-top: .1rem; }
+.lista-precios b { font-weight: 650; white-space: nowrap; }
+.lista-clara { max-width: 32rem; }
+.lista-clara li { border-bottom-color: rgba(255, 253, 251, .3); }
+
+/* Carta */
+.carta { background: var(--rosa); }
+
+.galeria {
+  display: flex; gap: 1rem;
+  overflow-x: auto; scroll-snap-type: x mandatory;
+  margin: 0 calc(var(--margen) * -1) 2.5rem; padding: 0 var(--margen) 1rem;
+  scroll-padding-inline: var(--margen);
+}
+@media (min-width: 60rem) { .galeria { margin-inline: 0; padding-inline: 0; scroll-padding-inline: 0; } }
+.galeria figure { margin: 0; flex: 0 0 auto; width: min(62vw, 15rem); scroll-snap-align: start; }
+.galeria figure:first-child { width: min(84vw, 26rem); }
+.galeria img { width: 100%; height: 20rem; object-fit: cover; border-radius: 1.25rem; }
+.galeria figcaption { margin-top: .5rem; font-family: var(--serif); font-size: 1.05rem; }
+
+.cartas { display: grid; gap: 2.5rem; }
+@media (min-width: 60rem) { .cartas { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; align-items: start; } }
+.grupo h3 { font-size: 1.9rem; color: var(--hoja); margin-bottom: .75rem; }
+
+details { border-top: 1px solid var(--rosa-hondo); }
+details:last-of-type { border-bottom: 1px solid var(--rosa-hondo); }
+summary {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  padding: .95rem 0; cursor: pointer; list-style: none;
+  font-weight: 650; font-size: 1.05rem;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: "+"; flex: none;
+  display: grid; place-items: center;
+  width: 1.8rem; height: 1.8rem; border-radius: 50%;
+  background: var(--espuma); color: var(--hoja); font-size: 1.25rem; line-height: 1;
+}
+details[open] summary::after { content: "−"; background: var(--hoja); color: var(--espuma); }
+details[open] { padding-bottom: 1rem; }
+.grupo > .nota { margin-top: .75rem; }
+
+/* Opiniones */
+.opiniones { background: var(--espuma); text-align: center; }
+.opiniones h2 { color: var(--hoja); }
+.opiniones p { max-width: 34rem; margin: 1rem auto; }
+.enlace { font-weight: 650; color: var(--hoja); text-underline-offset: 3px; }
+
+/* Cómo llegar */
+.llegar { background: var(--espuma); border-top: 1px solid var(--rosa); }
+.llegar-grilla { display: grid; gap: 2.5rem; }
+@media (min-width: 52rem) { .llegar-grilla { grid-template-columns: 1.2fr 1fr; gap: 4rem; } }
+.llegar address { font-style: normal; font-size: 1.2rem; margin: 1rem 0; }
+.llegar h3 { color: var(--hoja); margin-bottom: .5rem; }
+.horario { width: 100%; border-collapse: collapse; }
+.horario th, .horario td { padding: .7rem 0; border-bottom: 1px solid var(--rosa); text-align: left; }
+.horario td { text-align: right; font-variant-numeric: tabular-nums; }
+.horario .hoy th, .horario .hoy td { font-weight: 700; color: var(--hoja); }
+
+/* Pie */
+.pie { background: var(--hoja); color: var(--espuma); padding: 3rem 0; }
+.pie p { margin: .5rem 0; }
+.logotipo-chico { font-size: 3rem; color: var(--rosa); }
+.logotipo-chico span + span { color: var(--brote); font-size: 1rem; }
+.pie a { text-underline-offset: 3px; }
