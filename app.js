@@ -41,3 +41,16 @@
   }
   cartel.hidden = !cartel.textContent;
 })();
+
+// Acordeón: <details name="..."> ya abre de a uno por grupo; esto lo hace en navegadores viejos que no lo soportan.
+(function () {
+  if ("name" in HTMLDetailsElement.prototype) return;
+  document.querySelectorAll("details[name]").forEach(function (d) {
+    d.addEventListener("toggle", function () {
+      if (!d.open) return;
+      document.querySelectorAll('details[name="' + d.getAttribute("name") + '"]').forEach(function (otro) {
+        if (otro !== d) otro.open = false;
+      });
+    });
+  });
+})();
